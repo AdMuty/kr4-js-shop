@@ -124,6 +124,14 @@ html { scroll-padding-top: calc(var(--header-height, 100px) + 16px); }
 
 /* На компьютере фильтр находится слева */
 @media (min-width: 1024px) {
+    .catalog-filters {
+        position: sticky;
+        top: calc(var(--header-height, 100px) + 16px);
+        align-self: start;
+        max-height: calc(100dvh - var(--header-height, 100px) - 32px);
+        overflow-y: auto;
+    }
+
     .catalog-layout {
         grid-template-columns: 260px minmax(0, 1fr);
         grid-template-areas: "filters products";
